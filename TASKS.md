@@ -19,13 +19,13 @@
   - [x] Manejar errores y timeouts de la API sin tumbar el proceso principal.
   - [x] Commit: `feat: integrate Gemini API service`.
 
-- [ ] **Fase 4: Conector WhatsApp Web (Baileys)**
-  - [ ] Instalar `@whiskeysockets/baileys`, `qrcode-terminal` y `pino`.
-  - [ ] Crear módulo `src/services/whatsapp.ts` con sesión persistente en `auth_info/`, impresión de QR en terminal y reconexión automática ante desconexiones no fatales.
-  - [ ] Ignorar mensajes de grupos, estados y mensajes propios (`fromMe`), excepto comandos de control (`/pausa`, `/activo`).
-  - [ ] Implementar retraso aleatorio + presencia `composing` antes de responder.
-  - [ ] Conectar el flujo completo en `src/index.ts`.
-  - [ ] Commit: `feat: connect Baileys WhatsApp Web client with orchestrator`.
+- [x] **Fase 4: Conector WhatsApp Web (Baileys)**
+  - [x] Instalar `@whiskeysockets/baileys`, `qrcode-terminal` y `pino`.
+  - [x] Crear módulo `src/services/whatsapp.ts` con sesión persistente en `auth_info/`, impresión de QR en terminal y reconexión automática ante desconexiones no fatales.
+  - [x] Ignorar mensajes de grupos, estados y mensajes propios (`fromMe`), excepto comandos de control (`/pausa`, `/activo`).
+  - [x] Implementar retraso aleatorio + presencia `composing` antes de responder.
+  - [x] Conectar el flujo completo en `src/index.ts`.
+  - [x] Commit: `feat: connect Baileys WhatsApp Web client with orchestrator`.
 
 - [ ] **Fase 5: Persistencia y Operación Continua**
   - [ ] Agregar scripts de build y start en `package.json` (`build`, `start`, `dev`).

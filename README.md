@@ -86,3 +86,11 @@ docker compose logs -f hidefriends
 - `/activo`: reactiva las respuestas para ese contacto.
 
 Las respuestas normales esperan entre 3 y 7 segundos y muestran presencia de escritura antes de enviarse.
+
+## Verificación local
+
+```powershell
+npm run check
+```
+
+Este comando compila TypeScript y ejecuta las pruebas automatizadas sin conectarse a WhatsApp ni consumir la API de Gemini.

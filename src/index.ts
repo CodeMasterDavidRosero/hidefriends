@@ -13,6 +13,13 @@ if (!botEnabled) {
   const gemini = new GeminiService({ memory });
   const whatsapp = new WhatsAppService({ memory, gemini });
 
+  const shutdown = (signal: string) => {
+    console.log(`\n${signal} recibido. Cerrando hidefriends...`);
+    whatsapp.stop();
+  };
+  process.once("SIGINT", () => shutdown("SIGINT"));
+  process.once("SIGTERM", () => shutdown("SIGTERM"));
+
   void whatsapp.start().catch((error: unknown) => {
     console.error("No se pudo iniciar hidefriends:", error);
     process.exitCode = 1;

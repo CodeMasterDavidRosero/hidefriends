@@ -42,3 +42,11 @@ Al terminar, mostrar:
 1. Resumen de la estructura de archivos creada.
 2. Estado de `TASKS.md` con las casillas completadas.
 3. Comandos exactos para colocar la `GEMINI_API_KEY`, levantar el servicio con PM2 (`pm2 start ecosystem.config.cjs && pm2 save`) y escanear el código QR.
+
+## Fase 6: Calidad y endurecimiento
+
+- [x] Añadir pruebas automatizadas para memoria y comportamiento seguro de Gemini.
+- [x] Añadir comandos `test` y `check` al proyecto.
+- [x] Implementar apagado limpio ante `SIGINT` y `SIGTERM`.
+- [x] Verificar build y pruebas automatizadas.
+- [x] Crear commit y subir los cambios a `main`.

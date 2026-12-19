@@ -116,3 +116,5 @@ npm run check
 ```
 
 Este comando compila TypeScript y ejecuta las pruebas automatizadas sin conectarse a WhatsApp ni consumir la API de Gemini.
+
+Si una prueba real devuelve `HTTP 402` indicando que los créditos están agotados, abre [Google AI Studio > Projects](https://aistudio.google.com/projects), revisa la facturación del proyecto asociado a la clave y agrega saldo o configura un proyecto con crédito disponible. El código `402` no se soluciona cambiando el modelo ni el QR de WhatsApp.

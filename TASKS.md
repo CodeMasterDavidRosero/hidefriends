@@ -13,11 +13,11 @@
   - [x] Crear módulo `src/services/memory.ts` que lea `context/README.md` y haga `append` / lectura con ventana deslizante (últimos $N$ mensajes) sobre `context/chats/<remoteJid>.md`.
   - [x] Commit: `feat: add local markdown memory service`.
 
-- [ ] **Fase 3: Integración con Gemini API**
-  - [ ] Instalar `@google/genai` y `dotenv`.
-  - [ ] Crear módulo `src/services/gemini.ts` que combine `context/README.md` (system instruction) + historial de `chat.md` + mensaje entrante para generar la respuesta.
-  - [ ] Manejar errores y timeouts de la API sin tumbar el proceso principal.
-  - [ ] Commit: `feat: integrate Gemini API service`.
+- [x] **Fase 3: Integración con Gemini API**
+  - [x] Instalar `@google/genai` y `dotenv`.
+  - [x] Crear módulo `src/services/gemini.ts` que combine `context/README.md` (system instruction) + historial de `chat.md` + mensaje entrante para generar la respuesta.
+  - [x] Manejar errores y timeouts de la API sin tumbar el proceso principal.
+  - [x] Commit: `feat: integrate Gemini API service`.
 
 - [ ] **Fase 4: Conector WhatsApp Web (Baileys)**
   - [ ] Instalar `@whiskeysockets/baileys`, `qrcode-terminal` y `pino`.

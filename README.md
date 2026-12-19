@@ -18,6 +18,8 @@ notepad .env
 npm run build
 ```
 
+La única credencial obligatoria es `GEMINI_API_KEY`, que se obtiene desde Google AI Studio. Sin ella, el proceso puede conectarse a WhatsApp, pero no generará respuestas. No compartas la clave en el chat ni la cometas en Git; el archivo `.env` está ignorado.
+
 En `.env`, configura al menos:
 
 ```dotenv
@@ -28,6 +30,26 @@ BOT_ENABLED=true
 ```
 
 No subas `.env`, `auth_info/` ni las conversaciones de `context/chats/` al repositorio.
+
+## ¿Qué WhatsApp usará el bot?
+
+No es necesario indicar el número por adelantado. El bot responderá desde la cuenta de WhatsApp cuyo teléfono escanee el QR durante el primer arranque. En ese teléfono abre **Configuración > Dispositivos vinculados > Vincular un dispositivo** y escanea el código mostrado en la terminal. La sesión queda guardada en `auth_info/`; los siguientes arranques reutilizan esa cuenta.
+
+Para una prueba local segura:
+
+1. Completa `GEMINI_API_KEY` en `.env`.
+2. Ejecuta `npm run build`.
+3. Ejecuta `npm start` y escanea el QR.
+4. Envía un mensaje desde otro contacto a la cuenta vinculada.
+5. Para detenerlo, usa `Ctrl+C`; la sesión queda guardada.
+
+Si todavía no tienes la clave de Gemini, puedes comprobar el arranque sin responder mensajes con:
+
+```powershell
+$env:BOT_ENABLED="false"
+npm start
+Remove-Item Env:BOT_ENABLED
+```
 
 ## Primer arranque y QR
 

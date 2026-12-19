@@ -1,17 +1,17 @@
 # Plan de Tareas (`TASKS.md`)
 
-- [ ] **Fase 1: Inicialización y Git**
-  - [ ] Inicializar repositorio git local y configurar remote `origin` en `https://github.com/CodeMasterDavidRosero/hidefriends.git`.
-  - [ ] Crear `.gitignore` (excluyendo `node_modules/`, `dist/`, `.env`, `auth_info/`, `context/chats/`, `logs/`).
-  - [ ] Inicializar proyecto Node.js + TypeScript (`package.json`, `tsconfig.json`).
-  - [ ] Crear `.env.example` con `GEMINI_API_KEY`, `GEMINI_MODEL=gemini-2.5-flash`, `MAX_HISTORY_MESSAGES=20`, `BOT_ENABLED=true`.
-  - [ ] Hacer commit inicial y push a `main`.
+- [x] **Fase 1: Inicialización y Git**
+  - [x] Inicializar repositorio git local y configurar remote `origin` en `https://github.com/CodeMasterDavidRosero/hidefriends.git`.
+  - [x] Crear `.gitignore` (excluyendo `node_modules/`, `dist/`, `.env`, `auth_info/`, `context/chats/`, `logs/`).
+  - [x] Inicializar proyecto Node.js + TypeScript (`package.json`, `tsconfig.json`).
+  - [x] Crear `.env.example` con `GEMINI_API_KEY`, `GEMINI_MODEL=gemini-2.5-flash`, `MAX_HISTORY_MESSAGES=20`, `BOT_ENABLED=true`.
+  - [x] Hacer commit inicial y push a `main`.
 
-- [ ] **Fase 2: Estructura de Contexto Local (Markdown)**
-  - [ ] Crear carpeta `context/` con `context/README.md` (plantilla de reglas, tono y contexto del negocio/persona para el *System Instruction*).
-  - [ ] Crear carpeta `context/chats/` con `.gitkeep`.
-  - [ ] Crear módulo `src/services/memory.ts` que lea `context/README.md` y haga `append` / lectura con ventana deslizante (últimos $N$ mensajes) sobre `context/chats/<remoteJid>.md`.
-  - [ ] Commit: `feat: add local markdown memory service`.
+- [x] **Fase 2: Estructura de Contexto Local (Markdown)**
+  - [x] Crear carpeta `context/` con `context/README.md` (plantilla de reglas, tono y contexto del negocio/persona para el *System Instruction*).
+  - [x] Crear carpeta `context/chats/` con `.gitkeep`.
+  - [x] Crear módulo `src/services/memory.ts` que lea `context/README.md` y haga `append` / lectura con ventana deslizante (últimos $N$ mensajes) sobre `context/chats/<remoteJid>.md`.
+  - [x] Commit: `feat: add local markdown memory service`.
 
 - [ ] **Fase 3: Integración con Gemini API**
   - [ ] Instalar `@google/genai` y `dotenv`.

@@ -1,0 +1,12 @@
+services:
+  hidefriends:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./auth_info:/app/auth_info
+      - ./context:/app/context
+      - ./logs:/app/logs

@@ -27,13 +27,13 @@
   - [x] Conectar el flujo completo en `src/index.ts`.
   - [x] Commit: `feat: connect Baileys WhatsApp Web client with orchestrator`.
 
-- [ ] **Fase 5: Persistencia y Operación Continua**
-  - [ ] Agregar scripts de build y start en `package.json` (`build`, `start`, `dev`).
-  - [ ] Crear `ecosystem.config.cjs` para **PM2** con `autorestart: true`, `max_restarts`, logs rotativos y `watch: false`.
-  - [ ] Crear `Dockerfile` y `docker-compose.yml` con `restart: unless-stopped` y volúmenes persistentes para `auth_info/` y `context/`.
-  - [ ] Actualizar `README.md` raíz con pasos claros de instalación, configuración de `.env`, escaneo de QR y despliegue con PM2 / Docker.
-  - [ ] Verificar compilación limpia (`npm run build`).
-  - [ ] Commit final y `git push origin main`.
+- [x] **Fase 5: Persistencia y Operación Continua**
+  - [x] Agregar scripts de build y start en `package.json` (`build`, `start`, `dev`).
+  - [x] Crear `ecosystem.config.cjs` para **PM2** con `autorestart: true`, `max_restarts`, logs rotativos y `watch: false`.
+  - [x] Crear `Dockerfile` y `docker-compose.yml` con `restart: unless-stopped` y volúmenes persistentes para `auth_info/` y `context/`.
+  - [x] Actualizar `README.md` raíz con pasos claros de instalación, configuración de `.env`, escaneo de QR y despliegue con PM2 / Docker.
+  - [x] Verificar compilación limpia (`npm run build`).
+  - [x] Commit final y `git push origin main`.
 
 ## Criterio de Finalización
 

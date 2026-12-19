@@ -1,0 +1,88 @@
+# hidefriends
+
+Bot headless de WhatsApp Web conectado con Gemini, con memoria local en archivos Markdown.
+
+## Requisitos
+
+- Node.js 20 o superior.
+- Una cuenta de WhatsApp para vincular como dispositivo.
+- Una clave de Gemini.
+- PM2 para operación continua (opcional si se usa Docker).
+
+## Instalación y configuración
+
+```powershell
+npm install
+Copy-Item .env.example .env
+notepad .env
+npm run build
+```
+
+En `.env`, configura al menos:
+
+```dotenv
+GEMINI_API_KEY=tu_clave_de_gemini
+GEMINI_MODEL=gemini-2.5-flash
+MAX_HISTORY_MESSAGES=20
+BOT_ENABLED=true
+```
+
+No subas `.env`, `auth_info/` ni las conversaciones de `context/chats/` al repositorio.
+
+## Primer arranque y QR
+
+Ejecuta el proceso en primer plano para que el QR aparezca en la terminal:
+
+```powershell
+npm run build
+npm start
+```
+
+En WhatsApp del teléfono: **Configuración > Dispositivos vinculados > Vincular un dispositivo** y escanea el QR. La sesión queda guardada en `auth_info/` para los siguientes arranques.
+
+## Operación con PM2
+
+Instala PM2 y su rotador de logs una sola vez:
+
+```powershell
+npm install -g pm2
+pm2 install pm2-logrotate
+pm2 set pm2-logrotate:max_size 10M
+pm2 set pm2-logrotate:retain 7
+```
+
+Después de compilar, levanta y guarda el servicio:
+
+```powershell
+npm run build
+pm2 start ecosystem.config.cjs && pm2 save
+pm2 logs hidefriends
+```
+
+Comandos útiles:
+
+```powershell
+pm2 status
+pm2 restart hidefriends
+pm2 stop hidefriends
+```
+
+## Operación con Docker
+
+Configura `.env` y levanta el contenedor:
+
+```powershell
+Copy-Item .env.example .env
+notepad .env
+docker compose up -d --build
+docker compose logs -f hidefriends
+```
+
+`auth_info/`, `context/` y `logs/` se mantienen mediante volúmenes locales.
+
+## Control por contacto
+
+- `/pausa`: deja de responder a ese contacto.
+- `/activo`: reactiva las respuestas para ese contacto.
+
+Las respuestas normales esperan entre 3 y 7 segundos y muestran presencia de escritura antes de enviarse.

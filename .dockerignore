@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.git/
+.env
+auth_info/
+context/chats/*
+!context/chats/.gitkeep
+logs/
+*.log
